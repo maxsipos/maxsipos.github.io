@@ -1,201 +1,28 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <title>MAXsi POS – Android Point of Sale for Retail SMEs</title>
-  <meta name="description" content="MAXsi POS is an Android Point of Sale (POS) application for retail SMEs. Manage sales, inventory, and reports with a simple and reliable system." />
-  <meta name="robots" content="index,follow" />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="MAXsi POS – Android Point of Sale" />
-  <meta property="og:description" content="Android POS application for retail SMEs to manage sales, inventory, and reports." />
-  <meta property="og:url" content="https://maxsipos.github.io/" />
-
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MAXsi POS — Sistem Kasir Android, Desktop & Web Admin</title>
+  <meta name="description" content="MAXsi POS membantu retail, grosir, dan UMKM mengelola transaksi, stok, laporan, serta tim melalui Android, desktop, dan Web Admin.">
+  <meta property="og:title" content="MAXsi POS — Satu sistem untuk operasional toko"><meta property="og:description" content="Kelola transaksi, stok, laporan, dan tim dari Android, desktop, atau browser."><meta property="og:type" content="website"><meta property="og:url" content="https://maxsipos.github.io/"><meta name="theme-color" content="#07111f">
   <style>
-    :root { color-scheme: light dark; }
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
-      line-height: 1.6;
-    }
-    .wrap {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 28px 18px;
-    }
-    h1 { font-size: 32px; margin: 0 0 8px; }
-    h2 { font-size: 20px; margin-top: 26px; }
-    p { margin: 10px 0; }
-    ul { margin: 10px 0; padding-left: 20px; }
-    .card {
-      border: 1px solid rgba(127,127,127,.25);
-      border-radius: 14px;
-      padding: 18px;
-      background: rgba(127,127,127,.06);
-      margin-top: 16px;
-    }
-    .meta {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin-top: 14px;
-    }
-    @media (min-width: 860px) {
-      .meta { grid-template-columns: 1fr 1fr; }
-    }
-    .pill {
-      display: inline-block;
-      padding: 6px 10px;
-      border-radius: 999px;
-      border: 1px solid rgba(127,127,127,.35);
-      font-size: 12px;
-      margin-right: 8px;
-      margin-bottom: 6px;
-    }
-    .cta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
-    }
-    a.btn {
-      hint: none;
-      text-decoration: none;
-      padding: 10px 14px;
-      border-radius: 10px;
-      border: 1px solid rgba(127,127,127,.35);
-    }
-    a.btn.primary {
-      background: #2f6feb;
-      color: #fff;
-      border-color: transparent;
-    }
-    footer {
-      margin-top: 32px;
-      font-size: 13px;
-      opacity: .85;
-    }
+    :root{--bg:#07111f;--panel:#0e1b2d;--text:#f4f8fc;--muted:#a9b8c9;--line:#243852;--brand:#52d69b;--radius:22px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0,#153459 0,transparent 32rem),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0}.logo{font-weight:900;letter-spacing:-.04em;font-size:1.35rem;text-decoration:none}.logo span{color:var(--brand)}.nav-actions{display:flex;align-items:center;gap:12px}.lang{display:flex;padding:4px;border:1px solid var(--line);border-radius:999px;background:#091625}.lang button{border:0;background:transparent;color:var(--muted);padding:7px 11px;border-radius:999px;font-weight:700;cursor:pointer}.lang button.active{background:var(--text);color:var(--bg)}.nav-link{color:var(--muted);text-decoration:none;font-weight:700}.hero{padding:72px 0 88px;display:grid;grid-template-columns:1.3fr .7fr;gap:64px;align-items:center}.eyebrow{color:var(--brand);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:900}.hero h1{font-size:clamp(2.7rem,6vw,5.5rem);line-height:1.02;letter-spacing:-.06em;margin:14px 0 24px;max-width:900px}.lead{font-size:1.18rem;color:var(--muted);max-width:720px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;font-weight:800}.btn.primary{background:var(--brand);border-color:var(--brand);color:#052116}.hero-card{padding:26px;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(150deg,#132843,#0c1828);box-shadow:0 24px 80px #0005}.status{display:flex;gap:12px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.status:last-child{border:0}.dot{width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 20px var(--brand)}.status small{display:block;color:var(--muted)}section{padding:76px 0}.section-head{max-width:720px;margin-bottom:30px}.section-head h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.1;letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:26px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}.card .icon{font-size:1.7rem}.card h3{font-size:1.3rem;margin:16px 0 8px}.card p{color:var(--muted);margin:0 0 18px}.card a{color:var(--brand);font-weight:800;text-decoration:none}.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.feature{display:flex;gap:14px;padding:18px;border:1px solid var(--line);border-radius:16px;background:#0b1828}.check{color:var(--brand);font-weight:900}.feature strong{display:block}.feature span{color:var(--muted);font-size:.94rem}.cta{padding:48px;border-radius:30px;background:linear-gradient(120deg,var(--brand),#8ee4ff);color:#062019;display:flex;align-items:center;justify-content:space-between;gap:28px}.cta h2{font-size:clamp(1.8rem,4vw,3rem);line-height:1.1;letter-spacing:-.04em;margin:0}.cta p{margin:10px 0 0;max-width:650px}.cta .btn{background:#07111f;color:white;border-color:#07111f;white-space:nowrap}footer{padding:42px 0;color:var(--muted);display:flex;justify-content:space-between;border-top:1px solid var(--line)}footer a{text-decoration:none}@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:42px}.grid,.features{grid-template-columns:1fr}.nav-link{display:none}.cta{align-items:flex-start;flex-direction:column}footer{flex-direction:column;gap:8px}}@media(max-width:520px){.wrap{width:min(100% - 24px,1120px)}.hero h1{font-size:2.65rem}.hero{gap:36px}.lang button{padding:6px 8px}.cta{padding:28px}}
   </style>
-
-  <!-- Schema.org SoftwareApplication -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "MAXsi POS",
-    "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Android",
-    "description": "MAXsi POS is an Android Point of Sale (POS) application designed for retail SMEs to manage sales, inventory, and reports.",
-    "publisher": {
-      "@type": "Organization",
-      "name": "MAXsi POS"
-    },
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "IDR"
-    }
-  }
-  </script>
 </head>
-
 <body>
-  <main class="wrap">
-    <header>
-      <span class="pill">Android POS</span>
-      <span class="pill">Retail SMEs</span>
-      <span class="pill">Inventory & Reports</span>
-
-      <h1>MAXsi POS</h1>
-      <p>
-        MAXsi POS is an Android-based Point of Sale (POS) application designed to help small and medium retail businesses
-        manage daily operations efficiently. It provides a simple way to record sales, manage inventory, and review
-        business performance through clear reports.
-      </p>
-
-      <div class="meta">
-        <div><strong>Category:</strong> Point of Sale, Retail Management</div>
-        <div><strong>Platform:</strong> Android</div>
-        <div><strong>Target Users:</strong> Retail SMEs, grocery stores, minimarkets</div>
-        <div><strong>License:</strong> MIT License</div>
-      </div>
-
-      <div class="cta">
-        <a class="btn primary" href="https://maxsi.id/en/pos">Official Website</a>
-        <a class="btn" href="https://maxsipos.github.io/android/">Android Project Page</a>
-        <a class="btn" href="https://github.com/maxsipos/android">GitHub Repository</a>
-      </div>
-    </header>
-
-    <section>
-      <h2>Overview</h2>
-      <div class="card">
-        <p>
-          MAXsi POS focuses on practical retail workflows and ease of use. It is suitable for businesses that need
-          a lightweight POS system without complex configuration or enterprise-level overhead.
-        </p>
-        <p>
-          The application is designed primarily for Indonesian SMEs but is also suitable for retail businesses
-          in other growing markets.
-        </p>
-      </div>
-    </section>
-
-    <section>
-      <h2>Key Features</h2>
-      <div class="card">
-        <ul>
-          <li>Cash and cashless sales transactions</li>
-          <li>Product and inventory management</li>
-          <li>Stock monitoring and control</li>
-          <li>Sales reports and profit &amp; loss summaries</li>
-          <li>Daily and monthly transaction recaps</li>
-          <li>Transaction history tracking</li>
-          <li>Simple and user-friendly interface</li>
-          <li>Optimized for small and medium retail businesses</li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Project Pages</h2>
-      <div class="card">
-        <ul>
-          <li>
-            <strong>Android App:</strong>
-            <a href="https://maxsipos.github.io/android/">https://maxsipos.github.io/android/</a>
-          </li>
-          <li>
-            <strong>Minimarket Use Case:</strong>
-            <a href="https://maxsipos.github.io/toko-minimarket/">
-              https://maxsipos.github.io/toko-minimarket/
-            </a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section>
-      <h2>Project Status</h2>
-      <div class="card">
-        <p>
-          <strong>Status:</strong> Active / Production
-        </p>
-        <p>
-          MAXsi POS is actively maintained and continuously improved with a focus on stability, performance,
-          and real-world retail needs.
-        </p>
-      </div>
-    </section>
-
-    <footer>
-      <p>
-        © 2026 MAXsi POS
-      </p>
-    </footer>
+  <nav class="wrap nav"><a class="logo" href="/">MAXsi<span>POS</span></a><div class="nav-actions"><a class="nav-link" href="#platform" data-id="Platform" data-en="Platforms">Platform</a><div class="lang" aria-label="Pilihan bahasa"><button type="button" data-lang-button="id" class="active">ID</button><button type="button" data-lang-button="en">EN</button></div></div></nav>
+  <main>
+    <header class="wrap hero"><div><div class="eyebrow" data-id="Sistem kasir untuk operasional nyata" data-en="A point-of-sale system built for real operations">Sistem kasir untuk operasional nyata</div><h1 data-id="Satu sistem untuk kasir, stok, dan laporan." data-en="One system for checkout, inventory, and reporting.">Satu sistem untuk kasir, stok, dan laporan.</h1><p class="lead" data-id="MAXsi POS membantu retail, grosir, dan UMKM mengelola transaksi serta tim dari HP Android, komputer kasir, maupun browser." data-en="MAXsi POS helps retailers, wholesalers, and small businesses manage transactions and teams from Android phones, checkout computers, or any browser.">MAXsi POS membantu retail, grosir, dan UMKM mengelola transaksi serta tim dari HP Android, komputer kasir, maupun browser.</p><div class="actions"><a class="btn primary" href="https://maxsi.id/aplikasi-kasir/" data-id="Lihat website resmi" data-en="Visit official website">Lihat website resmi</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.maxsi.pos">Download Android</a></div></div><aside class="hero-card" aria-label="Platform MAXsi POS"><div class="status"><span class="dot"></span><div><strong>Android</strong><small data-id="Kasir & operasional mobile" data-en="Mobile checkout & operations">Kasir & operasional mobile</small></div></div><div class="status"><span class="dot"></span><div><strong>Desktop</strong><small data-id="POS native Windows & Linux" data-en="Native POS for Windows & Linux">POS native Windows & Linux</small></div></div><div class="status"><span class="dot"></span><div><strong>Web Admin</strong><small data-id="Owner, admin & gudang" data-en="Owners, admins & warehouse staff">Owner, admin & gudang</small></div></div></aside></header>
+    <section id="platform"><div class="wrap"><div class="section-head"><div class="eyebrow">Multi-platform</div><h2 data-id="Pilih perangkat sesuai peran." data-en="Use the right device for every role.">Pilih perangkat sesuai peran.</h2><p data-id="Semua platform terhubung dengan sistem dan data usaha yang sama." data-en="Every platform connects to the same business system and data.">Semua platform terhubung dengan sistem dan data usaha yang sama.</p></div><div class="grid">
+      <article class="card"><div class="icon">📱</div><h3>Android</h3><p data-id="Transaksi, stok, laporan, dan cetak nota Bluetooth dalam perangkat yang praktis dibawa." data-en="Run sales, manage inventory and reports, and print Bluetooth receipts from a portable device.">Transaksi, stok, laporan, dan cetak nota Bluetooth dalam perangkat yang praktis dibawa.</p><a href="/android/" data-id="Halaman Android →" data-en="Android page →">Halaman Android →</a></article>
+      <article class="card"><div class="icon">🖥️</div><h3>Desktop</h3><p data-id="Aplikasi native Windows 64-bit dan Linux 64-bit yang difokuskan untuk transaksi POS, lengkap dengan hotkey." data-en="A native Windows and Linux 64-bit app focused on fast POS transactions with keyboard shortcuts.">Aplikasi native Windows 64-bit dan Linux 64-bit yang difokuskan untuk transaksi POS, lengkap dengan hotkey.</p><a href="https://maxsi.id/aplikasi-kasir/desktop/" data-id="Detail Desktop →" data-en="Desktop details →">Detail Desktop →</a></article>
+      <article class="card"><div class="icon">🌐</div><h3>Web Admin</h3><p data-id="Owner, admin, dan petugas gudang dapat mengelola operasional serta memantau usaha melalui browser." data-en="Owners, admins, and warehouse staff can manage operations and monitor the business in a browser.">Owner, admin, dan petugas gudang dapat mengelola operasional serta memantau usaha melalui browser.</p><a href="https://maxsi.id/aplikasi-kasir/" data-id="Pelajari sistem →" data-en="Explore the system →">Pelajari sistem →</a></article>
+    </div></div></section>
+    <section><div class="wrap"><div class="section-head"><div class="eyebrow" data-id="Fitur inti" data-en="Core features">Fitur inti</div><h2 data-id="Operasional lebih rapi, keputusan lebih cepat." data-en="Cleaner operations, faster decisions.">Operasional lebih rapi, keputusan lebih cepat.</h2></div><div class="features">
+      <div class="feature"><div class="check">✓</div><div><strong data-id="Transaksi & nota" data-en="Sales & receipts">Transaksi & nota</strong><span data-id="Proses penjualan cepat dengan dukungan printer kasir." data-en="Fast checkout with receipt-printer support.">Proses penjualan cepat dengan dukungan printer kasir.</span></div></div><div class="feature"><div class="check">✓</div><div><strong data-id="Stok realtime" data-en="Real-time inventory">Stok realtime</strong><span data-id="Pantau pergerakan dan ketersediaan barang." data-en="Track product movement and availability.">Pantau pergerakan dan ketersediaan barang.</span></div></div><div class="feature"><div class="check">✓</div><div><strong data-id="Laporan otomatis" data-en="Automatic reports">Laporan otomatis</strong><span data-id="Ringkasan penjualan dan performa usaha yang mudah dibaca." data-en="Clear sales summaries and business performance reports.">Ringkasan penjualan dan performa usaha yang mudah dibaca.</span></div></div><div class="feature"><div class="check">✓</div><div><strong data-id="Multi perangkat & tim" data-en="Multiple devices & teams">Multi perangkat & tim</strong><span data-id="Kasir dan pengelola bekerja dari perangkat sesuai kebutuhan." data-en="Cashiers and managers work from the devices that suit them.">Kasir dan pengelola bekerja dari perangkat sesuai kebutuhan.</span></div></div><div class="feature"><div class="check">✓</div><div><strong data-id="Retail & grosir" data-en="Retail & wholesale">Retail & grosir</strong><span data-id="Mendukung barcode, multi satuan, serta harga ecer dan grosir." data-en="Supports barcodes, multiple units, and retail or wholesale pricing.">Mendukung barcode, multi satuan, serta harga ecer dan grosir.</span></div></div><div class="feature"><div class="check">✓</div><div><strong data-id="Akses berbasis peran" data-en="Role-based access">Akses berbasis peran</strong><span data-id="Alur kerja untuk kasir, owner, admin, dan gudang." data-en="Workflows for cashiers, owners, admins, and warehouse staff.">Alur kerja untuk kasir, owner, admin, dan gudang.</span></div></div>
+    </div></div></section>
+    <section><div class="wrap cta"><div><h2 data-id="Siapkan toko untuk bekerja lebih rapi." data-en="Set up your store for cleaner operations.">Siapkan toko untuk bekerja lebih rapi.</h2><p data-id="Pelajari fitur, pilihan layanan, panduan, dan cara mulai menggunakan MAXsi POS di website resmi." data-en="Explore features, service options, guides, and how to get started on the official MAXsi POS website.">Pelajari fitur, pilihan layanan, panduan, dan cara mulai menggunakan MAXsi POS di website resmi.</p></div><a class="btn" href="https://maxsi.id/aplikasi-kasir/" data-id="Mulai dari sini" data-en="Get started">Mulai dari sini</a></div></section>
   </main>
-</body>
-</html>
+  <footer class="wrap"><span>© 2026 MAXsi POS</span><span><a href="https://github.com/maxsipos">GitHub</a> · <a href="/toko-minimarket/" data-id="Untuk minimarket" data-en="For minimarkets">Untuk minimarket</a></span></footer>
+  <script>const setLanguage=lang=>{document.documentElement.lang=lang;document.querySelectorAll('[data-id][data-en]').forEach(el=>el.textContent=el.dataset[lang]);document.querySelectorAll('[data-lang-button]').forEach(btn=>btn.classList.toggle('active',btn.dataset.langButton===lang));localStorage.setItem('maxsi-language',lang)};document.querySelectorAll('[data-lang-button]').forEach(btn=>btn.addEventListener('click',()=>setLanguage(btn.dataset.langButton)));const saved=localStorage.getItem('maxsi-language'),preferred=saved||((navigator.language||'id').toLowerCase().startsWith('id')?'id':'en');setLanguage(preferred);</script>
+</body></html>
